@@ -39,6 +39,18 @@ Acceptance of learning results | - Can deploy the local working environment acco
 
 
 
+## Skill Assessment
+
+Skill | Expectation level
+-- | --
+Infrastructure as code | Ability to analyze, implement code used to manage IaaS and related dynamic infrastructure. Master at least one kind of IaC tools, able to refine existing infra code and use code to manage cloud resources. Able to troubleshoot on cloud.
+Pipeline design and automation | Ability to analyze, implement and troubleshoot CI and CD systems, source code and artefact repositories
+Cloud | Ability to analyze, provision, troubleshoot, and maintain systems for managing infrastructure on cloud
+Deployment automation | Ability to pair with developers to implement processes to package and deploy application, including build tools packaging containers and mobile.
+Securing infrastructure | Ability to design and implement infrastructure which exhibits good security properties. Able to provision security services in order in order to, for example secure data at rest and in transit.
+Systems administration | Ability to provision, maintain and troubleshoot one or more distribution of Linux. Includes package management, configuration management tools, shells.
+Container | Ability to pack artifacts and deploy application using container. Able to explain the basic thoery of container and resolve issues.
+
 
 
 

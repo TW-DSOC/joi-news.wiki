@@ -26,7 +26,6 @@ Any CICD tool can be used, such as Jenkins, GoCD, Github Actions
 <img width="704" alt="image" src="https://user-images.githubusercontent.com/105691488/224291818-79aca2c6-f105-4bb7-b2e3-c634b08ddc4f.png">
 
 ## Learning Path
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
   | Fundation Stage | Primary Stage | Intermediate Stage
 -- | -- | -- | --

@@ -8,5 +8,20 @@ Provide Dev with automation scripts so they can spin up a local development envi
 Dev can start the local front-end and database for end-to-end testing.
 The tools are not limited, and containers/virtual machines can be used to deploy the local environment.
 
+## Story2：provision cloud environment
+Create a cloud environment (using AWS) according to the infra architecture diagram, so that applications can be deployed on the cloud and provided to users.
+
+1) Pay attention to the network requirements in the infra architecture diagram
+2) Pay attention to the security settings, do not expose the service to the public network
+3) Any IaC tool can be used, terraform is recommended
+
+## Story3：setup pipelines
+
+Build pipelines so that the latest application changes can be quickly integrated and deployed to the cloud.
+
+Any CICD tool can be used, such as Jenkins, GoCD, Github Actions
+
+
+
 
 
